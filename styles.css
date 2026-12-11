@@ -1,0 +1,446 @@
+/* brussd: shared styles for all three pages.
+   Sizing is content-box on purpose: the design was drawn that way. */
+
+/* ---------- Base ---------- */
+body{margin:0;background:#FAFAF8;font-family:Inter,system-ui,sans-serif;color:#141413}
+h1,h2,h3,p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+a{color:#141413}
+img{display:block}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:2.5px solid #141413;outline-offset:3px}
+.on-dark :focus-visible{outline-color:#FAFAF8}
+
+.grot{font-family:'Inter Tight',Inter,sans-serif}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.muted{color:#55554F}
+
+.page{display:flex;flex-direction:column;color:#141413;background-color:#FAFAF8;background-image:radial-gradient(#E4E3DD 1px,transparent 1.2px);background-size:14px 14px}
+main{flex:1;display:flex;flex-direction:column}
+.wrap{max-width:1280px;margin:0 auto}
+
+/* ---------- Patterns ---------- */
+.dots-light{position:absolute;inset:0;background-image:radial-gradient(rgba(250,250,248,0.55) 1.1px,transparent 1.4px);background-size:6px 6px}
+.dot-text{background-image:radial-gradient(circle,#141413 1.35px,transparent 1.65px);background-size:5px 5px;-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- Tags ---------- */
+.tag{display:inline-flex;align-items:center;gap:8px;min-height:30px;padding:0 10px;border:1px solid #141413;background:#FAFAF8;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;color:#141413;white-space:nowrap}
+.tag-s{background:#141413;color:#FAFAF8}
+.tag-start{align-self:flex-start}
+.tag-line{background:transparent}
+.tag-light{background:transparent;color:#FAFAF8;border-color:#FAFAF8}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+
+/* ---------- Header ---------- */
+.site-header{padding:20px 5%;border-bottom:1px solid #141413;background:#FAFAF8}
+.header-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;text-decoration:none}
+.brand svg{flex-shrink:0}
+.brand span{font-size:21px;font-weight:700;color:#141413}
+.nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.navlink:hover .tag{background:#141413;color:#FAFAF8}
+
+/* ---------- Buttons and links ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-size:15px;font-weight:600;text-decoration:none}
+.btn-solid{background:#141413;color:#FAFAF8}
+.btn-solid:hover{background:#3A3A37}
+.btn-line{border:1px solid #141413;color:#141413}
+.btn-line:hover{background:#141413;color:#FAFAF8}
+.btn-light{background:#FAFAF8;color:#141413}
+.btn-light:hover{background:#C9C9C3}
+.seeall{color:#141413;font-weight:600;text-decoration:none}
+.seeall:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- Home: hero ---------- */
+.hero{padding:96px 5% 88px;border-bottom:1px solid #141413}
+.hero-row{display:flex;flex-wrap:wrap;gap:56px;align-items:flex-end;justify-content:space-between}
+.hero-copy{flex:1 1 620px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.hero-copy h1{font-size:clamp(2.8rem,6.4vw,5.8rem);line-height:1;letter-spacing:0;font-weight:700;text-wrap:balance}
+.hero-copy .tag{text-transform:uppercase}
+.hero-copy p{max-width:34rem;font-size:18px;line-height:1.65;color:#55554F}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-actions .btn{min-height:54px;padding:0 24px}
+.hero-actions .btn-solid{padding:0 28px}
+.hero-side{flex:0 1 260px;min-width:200px;display:flex;flex-direction:column;gap:12px}
+.portrait{position:relative;aspect-ratio:4/5;border:1px solid #141413;background:#FAFAF8;overflow:hidden}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 10%;mix-blend-mode:multiply}
+.hero-side p{font-size:13px;line-height:1.5}
+.hero-side strong{font-weight:500}
+
+/* ---------- Home: work header ---------- */
+.work-head{padding:64px 5% 24px;border-bottom:1px solid #141413;overflow:hidden}
+.work-head-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
+.work-head h2{font-size:clamp(3.4rem,10vw,9rem);line-height:1.2;padding-bottom:0.1em;font-weight:700;letter-spacing:0}
+.work-head p{margin-bottom:24px;font-size:13px;color:#55554F}
+
+/* ---------- Home: project cards ---------- */
+.project{padding:96px 5%;border-bottom:1px solid #141413;background:#FAFAF8;color:#141413}
+.project-dark{background:#141413;color:#FAFAF8}
+.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:56px;align-items:center}
+.project-copy{display:flex;flex-direction:column;gap:22px;min-width:0}
+.project-num{font-size:13px;color:#55554F}
+.project-copy h3{font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.05;font-weight:700}
+.project-client{font-size:14px;color:#55554F}
+.project-desc{max-width:30rem;font-size:16px;line-height:1.65;color:#55554F}
+.project-dark :is(.project-num,.project-client,.project-desc){color:#C9C9C3}
+.project-cta{align-self:flex-start;min-height:48px;padding:0 22px}
+.project-links{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.project-more{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;font-size:13px;font-weight:400;color:#55554F}
+.project-more-light{color:#C9C9C3}
+.project-shot{position:relative;aspect-ratio:1600/1100;overflow:hidden;min-width:0}
+.project-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.flow{position:relative;min-height:260px;border:1px solid #FAFAF8;overflow:hidden;display:flex;flex-direction:column;gap:20px;padding:24px}
+.flow>.dots-light{opacity:0.4;-webkit-mask-image:linear-gradient(200deg,#000 0%,transparent 65%);mask-image:linear-gradient(200deg,#000 0%,transparent 65%)}
+.flow>.tag{position:relative;align-self:flex-start}
+.flow-steps{position:relative;display:flex;flex-direction:column;align-items:stretch}
+.flow-step{border:1px solid #FAFAF8;padding:9px 12px;font-size:12px;line-height:1.4;background:#141413}
+.flow-step span{color:#C9C9C3}
+.flow-line{align-self:center;width:1px;height:14px;background:#FAFAF8}
+.flow-line-short{height:12px}
+.tiers{display:flex;gap:8px}
+.tier-btn{flex:1;min-height:44px;padding:0;border-radius:0;border:1px solid #FAFAF8;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;cursor:pointer;background:transparent;color:#FAFAF8;font-weight:400}
+.tier-btn[aria-pressed="true"]{background:#FAFAF8;color:#141413;font-weight:500}
+.tier-btn:focus-visible{outline-offset:2px}
+.flow-stat{position:relative;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;border-top:1px solid rgba(250,250,248,0.35);padding-top:14px}
+.flow-stat strong{font-size:28px;font-weight:700;line-height:1}
+.flow-stat span{font-size:12px;color:#C9C9C3}
+
+/* ---------- Home: automations list ---------- */
+.automations{padding:96px 5%;border-bottom:1px solid #141413}
+.automations-col{display:flex;flex-direction:column;gap:36px}
+.section-head{display:flex;flex-direction:column;gap:16px}
+.section-title{font-size:clamp(2rem,3.4vw,3rem);line-height:1.05;letter-spacing:0;font-weight:700}
+.automations .section-title{max-width:34rem}
+.rows{border:1px solid #141413;border-bottom:0}
+.work-row{display:grid;grid-template-columns:56px minmax(0,1.4fr) minmax(0,2fr) auto;gap:20px;align-items:center;padding:22px 18px;border-bottom:1px solid #141413;background:#FAFAF8}
+.work-row>span{font-size:13px}
+.work-row h3{min-width:0;font-size:22px;font-weight:700}
+.work-row p{font-size:14px;line-height:1.6;color:#55554F}
+.row-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid #141413;font-size:13px;font-weight:500;text-decoration:none;color:#141413}
+.row-link:hover{background:#141413;color:#FAFAF8}
+.automations-note{font-size:14px;color:#55554F}
+
+/* ---------- Home: about ---------- */
+.about{padding:100px 5%;border-bottom:1px solid #141413}
+.about-row{display:flex;flex-wrap:wrap;gap:64px;align-items:flex-start}
+.about .portrait{flex:0 1 320px;min-width:240px}
+.about-copy{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.about-copy p{font-size:17px;line-height:1.7;color:#3C3C38}
+
+/* ---------- Home: contact ---------- */
+.contact{position:relative;padding:100px 5%;background:#141413;color:#FAFAF8;overflow:hidden}
+.contact>.dots-light{opacity:0.22;-webkit-mask-image:linear-gradient(160deg,#000 0%,transparent 50%);mask-image:linear-gradient(160deg,#000 0%,transparent 50%)}
+.contact-row{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:40px}
+.contact-copy{flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.contact-copy .tag{border-color:#FAFAF8}
+.contact-copy h2{font-size:clamp(2.4rem,4.8vw,4.2rem);line-height:1;letter-spacing:0;font-weight:700}
+.contact-copy p{max-width:34rem;font-size:16px;line-height:1.65;color:#C9C9C3}
+.contact-side{flex:0 1 320px;display:flex;flex-direction:column;gap:14px}
+.contact-side .btn{min-height:56px;padding:0 28px;font-size:16px}
+.contact-side p{font-size:13px;color:#C9C9C3}
+.contact-side p a{color:#FAFAF8}
+
+/* ---------- Footer ---------- */
+.site-footer{padding:56px 5% 120px;border-top:1px solid #141413;overflow:hidden}
+.footer-col{display:flex;flex-direction:column;gap:32px}
+.footer-word{font-size:clamp(3rem,11vw,10rem);line-height:1.1;padding-bottom:0.1em;font-weight:700}
+.footer-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+.footer-mark{display:flex;align-items:center;gap:12px;min-height:44px;color:inherit;text-decoration:none}.footer-mark svg{flex-shrink:0}
+.footer-row p{font-size:13px;color:#55554F}
+
+/* ---------- Home: search dock ---------- */
+.dock{position:sticky;bottom:0;z-index:200;padding:12px 5% 16px;pointer-events:none}
+.dock-inner{position:relative;max-width:620px;margin:0 auto;pointer-events:auto}
+.panel{position:absolute;left:0;right:0;bottom:calc(100% + 8px);max-height:calc(100vh - 110px);overflow-y:auto;padding:10px;background:#FAFAF8;border:1px solid #141413;display:flex;flex-direction:column;gap:6px}
+.panel[hidden],.panel [hidden]{display:none}
+.panel-head{display:flex;justify-content:space-between;align-items:center;padding:0 4px 6px;border-bottom:1px solid #DDDCD5}
+.panel-head p{font-size:12px;text-transform:lowercase;color:#55554F}
+.panel-close{min-height:44px;min-width:44px;padding:0 10px;border:0;background:transparent;color:#55554F;font-size:12px;cursor:pointer}
+.results{display:flex;flex-direction:column;gap:2px}
+.result{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:8px 10px;text-decoration:none;color:#141413}
+.result-text{display:flex;flex-direction:column;gap:1px;min-width:0}
+.result-title{font-size:14px;font-weight:600}
+.result-blurb{font-size:12px;line-height:1.45;color:#55554F}
+.result-tag{flex-shrink:0;padding:2px 8px;border:1px solid #141413;font-size:12px;text-transform:lowercase}
+.no-results{padding:10px 6px 6px;display:flex;flex-direction:column;gap:12px}
+.no-results p{font-size:14px;line-height:1.6;color:#55554F}
+.no-results .btn{align-self:flex-start;min-height:44px;padding:0 16px;font-size:13px}
+.search{position:relative;display:flex;align-items:center;min-height:50px;background:#FAFAF8;border:1px solid #141413}
+/* Highlight ring: shown after the bar appears, and while the field has focus. It wipes in from the left and back out again. */
+.search::after{content:"";position:absolute;inset:-4.5px;border:2.5px solid #141413;pointer-events:none;clip-path:inset(-2px 100% -2px -2px);transition:clip-path .45s cubic-bezier(.2,.7,.3,1)}
+.search.hint::after,.search:focus-within::after{clip-path:inset(-2px)}
+.search:focus-within::after{transition-duration:.25s}
+.search.calm::after,.search.calm:focus-within::after{clip-path:inset(-2px 100% -2px -2px)}
+.search-prefix{align-self:stretch;display:inline-flex;align-items:center;padding:0 12px;background:#141413;color:#FAFAF8;font-size:13px}
+.search input{flex:1;min-width:0;min-height:48px;padding:0 14px;border:0;background:transparent;font-family:Inter,sans-serif;font-size:15px;color:#141413;outline:none}
+.search input::placeholder{color:#6B6B65}
+
+/* ---------- Workflows and websites: shared ---------- */
+.intro{padding:72px 5% 40px;border-bottom:1px solid #141413}
+.intro-col{display:flex;flex-direction:column;gap:24px}
+.crumbs{font-size:13px}
+.crumbs a{color:#55554F}
+.intro h1{max-width:52rem;font-size:clamp(2.6rem,6vw,5rem);line-height:1;font-weight:700;text-wrap:balance}
+.intro-col>p:last-child{max-width:40rem;font-size:18px;line-height:1.65;color:#55554F}
+
+.gallery{padding:56px 5% 96px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));border-top:1px solid #141413;border-left:1px solid #141413}
+.card{display:flex;border-right:1px solid #141413;border-bottom:1px solid #141413;background:#FAFAF8;transition:background-color .15s}
+.card:hover{background:#EDECE7}
+.card>article{flex:1;min-width:0;display:flex;flex-direction:column;gap:14px;padding:24px}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card-kicker{font-size:13px;color:#55554F}
+.card-tag{padding:3px 8px;border:1px solid #141413;font-size:12px}
+.card-title{font-size:24px;font-weight:700;line-height:1.12}
+.card-blurb{font-size:15px;line-height:1.55;color:#55554F}
+.card-blurb-clamp{display:-webkit-box;-webkit-line-clamp:3;line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card-shot{display:block;position:relative;margin-top:auto;padding:0;overflow:hidden;border:1px solid #141413;background:#fff;cursor:zoom-in}
+.card-shot img{width:100%;height:100%;object-fit:cover}
+.shot-workflow{width:100%;height:210px}
+.shot-workflow img{object-position:top}
+.shot-client{aspect-ratio:1080/920;background:#FAFAF8}
+.shot-concept{aspect-ratio:3/2}
+.card-links{display:flex;flex-wrap:wrap;align-items:center;gap:14px;min-height:44px}
+.act{font-size:13px;font-weight:500;text-decoration:none}
+.act:hover{text-decoration:underline;text-underline-offset:4px}
+.card-note{font-size:12px;color:#55554F}
+
+.cta-band{padding:72px 5%;background:#141413;color:#FAFAF8;border-top:1px solid #141413}
+.cta-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.cta-row h2{max-width:34rem;font-size:clamp(1.8rem,3.4vw,2.8rem);line-height:1.08;font-weight:700}
+.cta-row .btn{min-height:48px;padding:0 20px;border:1px solid #FAFAF8;background:#FAFAF8;color:#141413;font-size:14px}
+.cta-row .btn:hover{background:#141413;color:#FAFAF8}
+
+/* ---------- Workflows: featured ---------- */
+.featured{position:relative;padding:88px 5%;background:#141413;color:#FAFAF8;border-bottom:1px solid #141413;overflow:hidden}
+.featured>.dots-light{opacity:0.3;-webkit-mask-image:linear-gradient(200deg,#000 0%,transparent 60%);mask-image:linear-gradient(200deg,#000 0%,transparent 60%)}
+.featured-col{position:relative;display:flex;flex-direction:column;gap:36px}
+.featured-head{display:flex;flex-direction:column;gap:18px}
+.featured-head h2{max-width:46rem;font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.04;font-weight:700;text-wrap:balance}
+.featured-head p{max-width:40rem;font-size:17px;line-height:1.65;color:#C9C9C3}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));border-top:1px solid #FAFAF8;border-left:1px solid #FAFAF8}
+.branches li{display:flex;flex-direction:column;gap:8px;padding:18px;border-right:1px solid #FAFAF8;border-bottom:1px solid #FAFAF8}
+.branches .mono{font-size:12px;color:#C9C9C3}
+.branches li span:last-child{font-size:15px;line-height:1.5}
+.featured-shot{display:flex;flex-direction:column;gap:10px}
+.featured-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.featured-bar>span{font-size:12px;color:#C9C9C3}
+.featured-bar .lb-btn{min-height:44px;padding:0 16px;font-size:12px}
+.featured-img{display:block;padding:0;border:1px solid #FAFAF8;background:#fff;cursor:zoom-in}
+.featured-img img{width:100%;height:auto}
+.gallery-col{display:flex;flex-direction:column;gap:24px}
+.gallery-note{font-size:12px;line-height:1.6;color:#55554F}
+
+/* ---------- Websites ---------- */
+.sites{display:flex;flex-direction:column;gap:64px}
+.site-group{display:flex;flex-direction:column;gap:24px}
+.group-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.group-head h2{font-size:28px;font-weight:700}
+.group-head span{font-size:13px;color:#55554F}
+
+/* ---------- Full-size viewer ---------- */
+.lb-btn{border:1px solid #FAFAF8;background:transparent;color:#FAFAF8;cursor:pointer}
+.lb-btn:hover{background:#FAFAF8;color:#141413}
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(20,20,19,0.96);color:#FAFAF8}
+.lb[open]{display:flex;flex-direction:column}
+.lb::backdrop{background:transparent}
+.lb-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:14px 5%;border-bottom:1px solid #55554F}
+.lb-heading{display:flex;flex-direction:column;gap:2px;min-width:0}
+.lb-count{font-size:12px;color:#C9C9C3}
+.lb-title{font-size:20px;font-weight:700}
+.lb-close{min-height:44px;padding:0 16px;font-size:13px}
+.lb-body{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:12px;padding:16px 3%}
+.lb-arrow{flex-shrink:0;width:48px;height:48px;font-size:20px}
+.lb-stage{flex:1;min-width:0;height:100%;overflow:auto;display:flex;justify-content:center}
+.lb-stage img{max-width:100%;height:auto;background:#fff}
+.lb-fit img{max-height:100%;object-fit:contain}
+.lb-scroll{align-items:flex-start}
+.lb-blurb{padding:12px 5% 18px;text-align:center;font-size:14px;line-height:1.55;color:#C9C9C3}
+html.lb-open{overflow:hidden}
+
+.lb-tools{display:flex;gap:8px;margin-left:auto}
+.lb-zoom{display:none;width:44px;min-height:44px;padding:0;font-size:20px}
+
+/* ---------- Responsive and motion ---------- */
+@media (max-width:720px){
+  .nav .nav-extra{display:none}
+  .footer-word{font-size:27.5vw}
+  .work-row{grid-template-columns:1fr}
+}
+/* Viewer on phones (upright or sideways): no white box, tap or + to zoom, drag to pan. */
+@media (max-width:720px),(max-height:500px){
+  .lb-zoom{display:block}
+  .lb-heading{flex:1 1 0}
+  .lb-body{padding:12px 3%}
+  .lb-stage{align-items:center}
+  .lb-stage img{width:auto;height:auto;max-height:100%;cursor:zoom-in}
+  .lb-stage.is-zoomed{display:block;overscroll-behavior:contain}
+  .lb-stage.is-zoomed img{max-width:none;max-height:none;margin:0 auto;cursor:zoom-out}
+}
+/* Upright phones: arrows move under the image so it gets the full width. */
+@media (max-width:720px) and (min-height:501px){
+  .lb-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;column-gap:16px}
+  .lb-stage{grid-column:1/-1;grid-row:1}
+  .lb-arrow{grid-row:2}
+  .lb-arrow[data-prev]{grid-column:1;justify-self:end}
+  .lb-arrow[data-next]{grid-column:2;justify-self:start}
+  /* The websites viewer has no arrows, so its image takes both rows. */
+  .lb-stage.lb-scroll{grid-row:1/-1}
+}
+@media (max-height:500px){
+  .lb-head{padding-top:6px;padding-bottom:6px}
+  .lb-body{padding-top:6px;padding-bottom:6px}
+  .lb-blurb{padding-top:4px;padding-bottom:8px;font-size:12px}
+}
+/* iPhone Safari zooms the page on fields under 16px. */
+@media (max-width:720px),(pointer:coarse){
+  .search input{font-size:16px}
+}
+/* Touch screens: bigger tap areas for small text links, same look. */
+@media (pointer:coarse){
+  .seeall,.crumbs a,.contact-side p a,.act{position:relative;white-space:nowrap}
+  :is(.seeall,.crumbs a,.contact-side p a,.act)::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
+  .work-head p{line-height:44px;margin-bottom:8px}
+}
+/* Phones: bigger "Work." with its two links as stacked rows, all on one left edge. */
+@media (max-width:720px){
+  .work-head{padding-top:24px;padding-bottom:24px}
+  .work-head h2{font-size:28vw;line-height:1;padding-bottom:0}
+  .work-head p{display:flex;flex-direction:column;width:100%;margin:0;line-height:normal}
+  .work-head .sep{display:none}
+  .work-head .seeall{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;border-top:1px solid #141413;font-size:14px;font-weight:500}
+  .work-head .seeall:last-child{border-bottom:1px solid #141413}
+  .work-head .seeall:active{background:#EDECE7}
+  .work-head .seeall::after{content:none}
+}
+/* Wider screens: the two links beside "Work." are boxed tags, like the header buttons. */
+@media (min-width:720.02px){
+  /* The bottom margin lifts the boxes to the baseline of "Work.", at any heading size. */
+  .work-head p{display:flex;flex-wrap:wrap;gap:8px;line-height:normal;margin-bottom:calc(clamp(3.4rem,10vw,9rem) * .332)}
+  .work-head .sep{display:none}
+  .work-head .seeall{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:1px solid #141413;background:#FAFAF8;font-weight:400;white-space:nowrap}
+  .work-head .seeall:hover{background:#141413;color:#FAFAF8;text-decoration:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+
+/* ---------- Effects (added by effects.js; nothing here applies without it) ---------- */
+/* Smooth scroll (from lenis.css) */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-stopped{overflow:clip}
+[data-jumped]:focus,[data-jumped]:focus-visible{outline:none}
+
+/* Section markers: they sit inside the 5% side margin, so they never cover content. */
+.markers{display:none}
+@media (min-width:720px){
+  .markers{position:fixed;right:4px;top:50%;transform:translateY(-50%);z-index:100;display:flex;flex-direction:column}
+}
+.marker{position:relative;width:24px;height:24px;padding:0;border:0;background:transparent;cursor:pointer}
+.marker::before{content:"";position:absolute;left:7px;top:7px;width:8px;height:8px;border:1px solid #141413;background:#FAFAF8;box-shadow:0 0 0 1px #FAFAF8}
+.marker[aria-current]::before{background:#141413}
+.marker:focus-visible{outline-offset:-1px;box-shadow:0 0 0 4px #FAFAF8}
+.marker .tag{position:absolute;right:28px;top:50%;transform:translateY(-50%);min-height:26px;font-size:12px;opacity:0;visibility:hidden;pointer-events:none}
+.marker:focus-visible .tag{opacity:1;visibility:visible}
+@media (hover:hover){.marker:hover .tag{opacity:1;visibility:visible}}
+.marker.is-dismissed .tag{opacity:0;visibility:hidden}
+@media print{.markers{display:none}}
+
+/* Reveals: .rv is added only by effects.js, only to things below the first screen. */
+.rv{opacity:0}
+.rv-card{transform:translateY(16px)}
+.rv.rv-in{animation:.5s cubic-bezier(.2,.7,.3,1) var(--rv-delay,0ms) both}
+.rv-x.rv-in{animation-name:wipe-x}
+.rv-y.rv-in{animation-name:wipe-y}
+.rv-card.rv-in{animation-name:wipe-card}
+@keyframes wipe-x{from{opacity:1;clip-path:inset(-.2em 100% -.2em -.2em)}to{opacity:1;clip-path:inset(-.2em)}}
+@keyframes wipe-y{from{opacity:1;clip-path:inset(100% -4px -4px -4px)}to{opacity:1;clip-path:inset(-4px)}}
+@keyframes wipe-card{from{opacity:0;transform:translateY(16px);clip-path:inset(100% 0 0 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+@media print{.rv{opacity:1;transform:none}}
+
+/* Dot spotlight: a 140px patch behind the content that follows the mouse. */
+.has-spot{position:relative;isolation:isolate;overflow:clip}
+.spot{position:absolute;left:0;top:0;z-index:-1;width:140px;height:140px;pointer-events:none;transform:translate(var(--x),var(--y));background-position:var(--gx) var(--gy);-webkit-mask-image:radial-gradient(closest-side,#000 20%,transparent);mask-image:radial-gradient(closest-side,#000 20%,transparent)}
+.page>.spot{background-image:radial-gradient(#AFAEA8 1px,transparent 1.2px);background-size:14px 14px}
+:is(.contact,.featured,.project-dark,.cta-band)>.spot{background-image:radial-gradient(rgba(250,250,248,0.3) 1.1px,transparent 1.4px);background-size:6px 6px}
+@media print{.spot{display:none}}
+
+/* Opening animation. When a page is opened (not reloaded, not back), the inline script in <head>
+   sets html.fx and html.fx-hold. The top block (hero or page intro) wipes in with pure CSS under
+   html.fx, so it starts on the first paint and never waits for a script. Everything else is held
+   back by html.fx-hold until effects.js plays it and clears that flag. A timer clears both flags
+   after 2.5 seconds so nothing can stay hidden. Opening a #link plays whatever is on screen there. */
+html.fx :is(.hero .tag-start,.intro .crumbs){animation:wipe-x .8s cubic-bezier(.2,.7,.3,1) 0ms backwards}
+html.fx :is(.hero h1,.intro h1){animation:wipe-x .8s cubic-bezier(.2,.7,.3,1) 120ms backwards}
+html.fx :is(.hero-copy>p,.intro-col>p:last-child){animation:wipe-y .8s cubic-bezier(.2,.7,.3,1) 240ms backwards}
+html.fx .hero-actions{animation:wipe-y .8s cubic-bezier(.2,.7,.3,1) 360ms backwards}
+html.fx .hero-side{animation:wipe-y .8s cubic-bezier(.2,.7,.3,1) 480ms backwards}
+html.fx-hold :is(.work-head h2, .section-head > .tag, .section-title, .about-copy > .tag, .about-copy > .tags, .contact-copy > .tag, .contact-copy > h2, .featured-head > .tag, .featured-head > h2, .group-head, .cta-row h2, .project-copy, .flow, .project-shot, .featured-shot, .featured-head > p, .about .portrait, .about-copy > p, .contact-copy > p, .contact-side, .work-head p, .gallery-note, .cta-row .btn, .automations-note, .cards > .card, .rows > .work-row, .branches > li){opacity:0}
+.rv-in.rv-open{animation-duration:.8s}
+@media print{html.fx-hold :is(.work-head h2, .section-head > .tag, .section-title, .about-copy > .tag, .about-copy > .tags, .contact-copy > .tag, .contact-copy > h2, .featured-head > .tag, .featured-head > h2, .group-head, .cta-row h2, .project-copy, .flow, .project-shot, .featured-shot, .featured-head > p, .about .portrait, .about-copy > p, .contact-copy > p, .contact-side, .work-head p, .gallery-note, .cta-row .btn, .automations-note, .cards > .card, .rows > .work-row, .branches > li){opacity:1}}
+
+/* Search bar: hidden for the first 2 seconds, then wipes in from the left.
+   visibility keeps it out of reach (focus, clicks, screen readers) until it appears. */
+.dock-inner{animation:dock-in .5s cubic-bezier(.2,.7,.3,1) 2s backwards}
+@keyframes dock-in{from{visibility:hidden;clip-path:inset(-4px 100% -4px -4px)}to{visibility:visible;clip-path:inset(-4px)}}
+
+/* ---------- Search dock: question and answer mode (main.js) ---------- */
+button.result{width:100%;border:0;background:transparent;font:inherit;text-align:left;cursor:pointer}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.panel.is-chat{height:min(640px,calc(100vh - 110px));overflow:hidden;animation:chat-open .4s cubic-bezier(.2,.7,.3,1)}
+@supports (height:1dvh){.panel.is-chat{height:min(640px,calc(100dvh - 110px))}}
+.panel.is-chat>.panel-head,.panel.is-chat>[aria-live]{display:none}
+.chat{display:flex;flex-direction:column;gap:8px;flex:1;min-height:0}
+.chat[hidden]{display:none}
+.chat .panel-head{display:flex}
+.chat .panel-head p{flex:1;text-align:center}
+.chat-log{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:16px;padding:12px 4px}
+.chat-log:focus-visible{outline:2.5px solid #141413;outline-offset:-2px}
+.msg{max-width:94%;margin:0}
+.msg-user{align-self:flex-end;padding:10px 14px;background:#141413;color:#FAFAF8;font-size:14px;line-height:1.5}
+.msg-bot{align-self:flex-start;display:flex;flex-direction:column;gap:10px;animation:msg-in .35s cubic-bezier(.2,.7,.3,1) backwards}
+.msg-bot .who{font-size:12px;text-transform:lowercase;color:#55554F}
+.msg-bot p{font-size:14px;line-height:1.65;color:#141413}
+.msg-bot .btn{align-self:flex-start;min-height:44px;padding:0 16px;font-size:13px}
+.typing{flex-direction:row;gap:5px;padding:6px 0}
+.typing span:not(.sr-only){width:6px;height:6px;background:#141413;animation:typing 1s ease-in-out infinite}
+.typing span:nth-child(3){animation-delay:.15s}
+.typing span:nth-child(4){animation-delay:.3s}
+.shots{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border:1px solid #141413;animation:msg-in .4s cubic-bezier(.2,.7,.3,1) calc(var(--i,0) * 70ms) backwards}
+.msg-bot .shots-note{font-size:12px;line-height:1.5;color:#55554F}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding-top:8px;border-top:1px solid #DDDCD5}
+.chips[hidden]{display:none}
+.chip{min-height:44px;padding:0 12px;border:1px solid #141413;background:#FAFAF8;color:#141413;font:inherit;font-size:13px;cursor:pointer}
+.chip:hover{background:#141413;color:#FAFAF8}
+@keyframes chat-open{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+@keyframes msg-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes typing{0%,100%{opacity:.25}50%{opacity:1}}
+@media (max-width:480px){.shots{grid-template-columns:repeat(2,1fr)}}
+
+.msg-actions{display:flex;flex-wrap:wrap;gap:8px}
+.msg-bot .msg-actions .btn{min-height:44px;padding:0 16px;font-size:13px}
+
+/* ---------- Search bar: rotating suggestions (main.js) ---------- */
+.search-field{position:relative;flex:1;min-width:0;display:flex;align-items:center}
+.search-field input{flex:1}
+.search-cue{position:absolute;inset:0 0 0 14px;display:flex;align-items:center;overflow:hidden;pointer-events:none;font-family:Inter,sans-serif;font-size:15px;color:#6B6B65}
+.search-cue[hidden]{display:none}
+.cue-line{position:absolute;left:0;white-space:nowrap}
+.cue-line.is-in{animation:cue-in .4s cubic-bezier(.2,.7,.3,1) backwards}
+.cue-line.is-out{animation:cue-out .3s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes cue-in{from{opacity:0;transform:translateY(6px);clip-path:inset(0 100% 0 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+@keyframes cue-out{from{opacity:1;clip-path:inset(0)}to{opacity:0;clip-path:inset(0 0 0 100%)}}
+
+
+
+
+
+/* Phones: when the highlight ring is off it is fully hidden, not just clipped to nothing, so no hairline of it can show left of the bar. */
+@media (max-width:720px){
+  .search::after{visibility:hidden;transition:clip-path .45s cubic-bezier(.2,.7,.3,1),visibility 0s linear .45s}
+  .search.hint::after,.search:focus-within::after{visibility:visible;transition-delay:0s,0s}
+  .search:focus-within::after{transition:clip-path .25s cubic-bezier(.2,.7,.3,1),visibility 0s}
+  .search.calm::after,.search.calm:focus-within::after{visibility:hidden;transition:clip-path .25s cubic-bezier(.2,.7,.3,1),visibility 0s linear .25s}
+}

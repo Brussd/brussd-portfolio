@@ -1,0 +1,22 @@
+# Original source files: kept on this computer, never published.
+# The site only uses the copies in assets/.
+/html pages/
+/ghl automations/
+/website showcases/
+/portrait/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.claude/
+*.log
+
+# Local environment and hosting folders
+.env
+.env.*
+.vercel/
+.netlify/
+/land acquisition images/
+/knowledge base.md
