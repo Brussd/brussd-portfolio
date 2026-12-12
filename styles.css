@@ -446,6 +446,8 @@ button.result{width:100%;border:0;background:transparent;font:inherit;text-align
 }
 
 /* About: Learn more button and the What I do panel */
-.about-more{align-self:flex-start;min-height:48px;padding:0 22px;background:transparent;font-family:inherit;cursor:pointer}
+.about-more{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;margin-left:-6px;padding:0 6px;border:0;background:transparent;font-size:14px;cursor:pointer}
+.about-more span{display:inline-block;margin-left:8px;transition:transform .2s cubic-bezier(.2,.7,.3,1)}
+.about-more:hover span,.about-more:focus-visible span{transform:translateX(4px)}
 .panel.is-services{max-height:60vh;box-sizing:border-box}
 @supports (height:1dvh){.panel.is-services{max-height:60dvh}}
