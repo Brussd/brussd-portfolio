@@ -447,5 +447,5 @@ button.result{width:100%;border:0;background:transparent;font:inherit;text-align
 
 /* About: Learn more button and the What I do panel */
 .about-more{align-self:flex-start;background:transparent;cursor:pointer}
-.panel.is-services{max-height:60vh;box-sizing:border-box}
+.panel.is-services{max-height:60vh;box-sizing:border-box;animation:chat-open .4s cubic-bezier(.2,.7,.3,1)}
 @supports (height:1dvh){.panel.is-services{max-height:60dvh}}
