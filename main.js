@@ -67,7 +67,7 @@
     {"title":"CRM migration","tag":"service","href":"#about","blurb":"Move from spreadsheets or another CRM into GoHighLevel, with clean data from day one.","words":"crm migration migrate move import spreadsheet gohighlevel switch","group":"what"},
     {"title":"Business dashboards","tag":"service","href":"#about","blurb":"See leads, replies and bookings in one place.","words":"dashboard dashboards reporting report leads replies bookings metrics","group":"what"},
     {"title":"Database reactivation","tag":"service","href":"#about","blurb":"Re-engage old leads with a short follow-up sequence.","words":"database reactivation reengage re-engage old leads dormant sequence","group":"what"},
-    {"title":"Websites","tag":"service","href":"#about","blurb":"Simple sites and forms that send leads straight into your CRM.","words":"website websites site sites form forms web design crm","group":"what"},
+    {"title":"Websites and landing pages","tag":"service","href":"#about","blurb":"Simple websites, landing pages and forms that send leads straight into your CRM.","words":"website websites landing page pages site sites form forms web design crm","group":"what"},
     {"title":"And more","tag":"ask","href":"#book","blurb":"Something else slipping? Tell me on a free audit.","words":"more other something else slipping free audit book call","group":"what"}
   ];
 
