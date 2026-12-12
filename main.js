@@ -43,7 +43,7 @@
 
   /* ---------- Home: ask:// search ---------- */
   var SEARCH_INDEX = [
-    {"title":"Learn more about brussd","tag":"About","action":"chat","blurb":"Ask a question and get the short answer.","words":"about brussd who background experience real estate isabela bio ask question"},
+    {"title":"Learn more about Brussd","tag":"About","action":"chat","blurb":"Ask a question and get the short answer.","words":"about brussd who background experience real estate isabela bio ask question"},
     {"title":"Form Lead Scoring","tag":"Automation","href":"#projects","blurb":"Tags and scores every form lead Hot, Warm or Cold, then confirms by SMS and email.","words":"speed-to-lead qualification form sms email alert tier case study real estate"},
     {"title":"Email Outreach Sequence","tag":"Automation","href":"#work","blurb":"Sends a five-email sequence and stops when a lead replies or books.","words":"email outreach campaign cold sequence follow-up reply unsubscribe pipeline b2b"},
     {"title":"Buyer & Seller Lead Capture","tag":"Automation","href":"#work","blurb":"Routes buyers and sellers into the right follow-up.","words":"buyer seller routing lead capture real estate"},
@@ -59,7 +59,7 @@
     {"title":"Client projects","tag":"Project","href":"#projects","blurb":"Two client builds, with the problem, the build and the result.","words":"projects case study client result overview slides real estate b2b"},
     {"title":"Pricing","tag":"Info","href":"#book","blurb":"Shared on the free audit call.","words":"pricing price cost package packages fee"},
     {"title":"Free lead-process audit","tag":"Service","href":"#book","blurb":"A free 30-minute call to find where your leads slip.","words":"audit book call contact free"},
-    {"title":"Frequently asked questions","tag":"Info","href":"#book","blurb":"Tools, getting started and what makes brussd different.","words":"faq questions tools gohighlevel start"},
+    {"title":"Frequently asked questions","tag":"Info","href":"#book","blurb":"Tools, getting started and what makes Brussd different.","words":"faq questions tools gohighlevel start"},
     {"title":"Pipeline restoration","tag":"service","href":"#about","blurb":"Rebuild your stages so every lead is tracked from first contact to booked call.","words":"pipeline stages tracking lead first contact booked call rebuild restore","group":"what"},
     {"title":"CRM organization","tag":"service","href":"#about","blurb":"Tidy fields, tags and ownership so your team knows who to contact and why.","words":"crm organize organise fields tags ownership owner tidy","group":"what"},
     {"title":"Data clean-up","tag":"service","href":"#about","blurb":"Remove duplicates, fill gaps and fix messy records.","words":"data cleanup clean duplicates duplicate records messy gaps","group":"what"},
@@ -74,11 +74,11 @@
   /* Pre-written answers, taken only from knowledge base.md. No server, no API. */
   var MAIL = 'contact.brussd@gmail.com';
   var AUDIT = { label: 'Book a free audit →', href: 'https://calendly.com/contact-brussd/free-lead-audit', external: true };
-  var INTRO = 'brussd is Ebberussd Bansuan, an automation and web designer from Isabela, Philippines.\n\nHe has 3+ years of experience in real estate, handling leads from first inquiry to closing. Today he builds lead systems and websites for real estate and B2B teams.\n\nHe works independently, with direct communication, and is open for new clients.';
+  var INTRO = 'Brussd is Ebberussd Bansuan, an automation and web designer from Isabela, Philippines.\n\nHe has 3+ years of experience in real estate, handling leads from first inquiry to closing. Today he builds lead systems and websites for real estate and B2B teams.\n\nHe works independently, with direct communication, and is open for new clients.';
   var PHOTOS = {
     designs: {
       dir: 'designs',
-      note: 'A few of the graphic designs brussd has made.',
+      note: 'A few of the graphic designs Brussd has made.',
       items: [
         ['seller-tip', 'Social post design: a seller tip on de-cluttering, black marble beside a white card and a vase'],
         ['real-estate-glass', 'Social post design: Real Estate, Your New Home, over a grey glass building'],
@@ -91,30 +91,30 @@
   };
 
   var ANSWERS = [
-    { id: 'about', q: 'Who is brussd?', keys: ['who', 'about', 'background', 'experience', 'isabela', 'based', 'from', 'bio', 'agent', 'nickname', 'name'], a: INTRO },
+    { id: 'about', q: 'Who is Brussd?', keys: ['who', 'about', 'background', 'experience', 'isabela', 'based', 'from', 'bio', 'agent', 'nickname', 'name'], a: INTRO },
     { id: 'build', q: 'What do you build?', keys: ['build', 'services', 'service', 'offer', 'automation', 'automations', 'workflow', 'workflows', 'lead system', 'do you do', 'what do you'], a: 'I fix the parts of your CRM where leads get lost: messy data, broken pipelines and manual follow-up.\n\nThat means rebuilding your pipeline stages, organising fields, tags and ownership, cleaning up your data, and migrating you into GoHighLevel or the CRM you prefer, from spreadsheets or your current system. On top of that, I automate replies, follow-ups and alerts, build dashboards for leads, replies and bookings, re-engage old leads, and build the websites and landing pages that feed your CRM.\n\nI also do graphic design, not AI-generated. Some of it is below.', photos: 'designs', links: [{ label: 'See workflows \u2192', href: 'workflows' }, { label: 'See websites \u2192', href: 'websites' }] },
-    { id: 'process', q: 'How does it work?', keys: ['process', 'how does it work', 'how it works', 'working together', 'start', 'steps', 'begin', 'invoice', 'contract'], a: 'Every project starts with a conversation, by call, SMS or email, about the problem, the current process and the tools to use. Then brussd sends an invoice that lists everything included, and a contract sets the terms before work starts.' },
+    { id: 'process', q: 'How does it work?', keys: ['process', 'how does it work', 'how it works', 'working together', 'start', 'steps', 'begin', 'invoice', 'contract'], a: 'Every project starts with a conversation, by call, SMS or email, about the problem, the current process and the tools to use. Then Brussd sends an invoice that lists everything included, and a contract sets the terms before work starts.' },
     { id: 'cost', q: 'How much does it cost?', keys: ['cost', 'price', 'pricing', 'how much', 'charge', 'fee', 'quote', 'rate', 'budget', 'expensive', 'cheap'], a: 'It depends on what is discussed. Every project is custom, so pricing is shared after your needs are clear. A free lead audit is a good first step.', cta: AUDIT },
     { id: 'time', q: 'How long does it take?', keys: ['long', 'timeline', 'time', 'weeks', 'days', 'deadline', 'turnaround', 'delivery', 'fast', 'quick'], a: 'It depends on the agreed project. A single automation usually takes less than a week, depending on how complex it is. For websites, the timeline depends on scope and is agreed on the call.' },
-    { id: 'pay', q: 'How do payments work?', keys: ['pay', 'payment', 'payments', 'deposit', 'down payment', 'milestone', 'retainer'], a: 'brussd sends an invoice that lists everything included. A contract sets the terms, with a 50% down payment, or payment per milestone, before work starts.' },
-    { id: 'audit', q: 'What is the free lead audit?', keys: ['audit', 'free', 'call', 'book', 'booking', 'consult', 'meeting', 'schedule'], a: 'It is a short call, about 30 minutes, where brussd spots where your leads are slipping and suggests ideas for fixing it, at no cost. Pick a time with the button below, or email ' + MAIL + '.', cta: AUDIT },
-    { id: 'ghl', q: 'Do I need GoHighLevel?', keys: ['gohighlevel', 'highlevel', 'ghl', 'need'], a: 'No. You don’t need GoHighLevel already. It is brussd’s main tool, and a client does not need to have it.' },
-    { id: 'crm', q: 'Do you use HubSpot or Follow Up Boss?', keys: ['hubspot', 'follow up boss', 'pipedrive', 'lofty', 'crm', 'zapier', 'n8n'], a: 'Yes. brussd can use them as part of an automation, and can also build the automation inside them. The same goes for Pipedrive and Lofty.' },
-    { id: 'tools', q: 'Which tools do you use?', keys: ['tool', 'tools', 'tech', 'stack', 'software', 'claude', 'vs code', 'lovable', 'vercel', 'framer', 'canva'], a: 'GoHighLevel is the main tool. brussd also works with HubSpot, Pipedrive, Lofty, Follow Up Boss, Zapier and n8n, and builds with Claude and VS Code, so projects ship faster. Websites use tools such as Lovable, Vercel, Framer and Cloudflare.' },
-    { id: 'web', q: 'Do you build websites too?', keys: ['website', 'websites', 'web', 'site', 'funnel', 'funnels', 'design', 'landing'], a: 'Yes. brussd builds GoHighLevel websites and funnels, and custom responsive websites, such as a seven-page site for Integrated Benefit Systems.' },
-    { id: 'b2b', q: 'Do you work with B2B companies?', keys: ['b2b', 'business', 'company', 'companies', 'sales team', 'brokerage', 'brokerages', 'industry', 'who do you'], a: 'Yes. brussd builds lead systems and websites for real estate agents, teams and brokerages, and for B2B sales teams.' },
+    { id: 'pay', q: 'How do payments work?', keys: ['pay', 'payment', 'payments', 'deposit', 'down payment', 'milestone', 'retainer'], a: 'Brussd sends an invoice that lists everything included. A contract sets the terms, with a 50% down payment, or payment per milestone, before work starts.' },
+    { id: 'audit', q: 'What is the free lead audit?', keys: ['audit', 'free', 'call', 'book', 'booking', 'consult', 'meeting', 'schedule'], a: 'It is a short call, about 30 minutes, where Brussd spots where your leads are slipping and suggests ideas for fixing it, at no cost. Pick a time with the button below, or email ' + MAIL + '.', cta: AUDIT },
+    { id: 'ghl', q: 'Do I need GoHighLevel?', keys: ['gohighlevel', 'highlevel', 'ghl', 'need'], a: 'No. You don’t need GoHighLevel already. It is Brussd’s main tool, and a client does not need to have it.' },
+    { id: 'crm', q: 'Do you use HubSpot or Follow Up Boss?', keys: ['hubspot', 'follow up boss', 'pipedrive', 'lofty', 'crm', 'zapier', 'n8n'], a: 'Yes. Brussd can use them as part of an automation, and can also build the automation inside them. The same goes for Pipedrive and Lofty.' },
+    { id: 'tools', q: 'Which tools do you use?', keys: ['tool', 'tools', 'tech', 'stack', 'software', 'claude', 'vs code', 'lovable', 'vercel', 'framer', 'canva'], a: 'GoHighLevel is the main tool. Brussd also works with HubSpot, Pipedrive, Lofty, Follow Up Boss, Zapier and n8n, and builds with Claude and VS Code, so projects ship faster. Websites use tools such as Lovable, Vercel, Framer and Cloudflare.' },
+    { id: 'web', q: 'Do you build websites too?', keys: ['website', 'websites', 'web', 'site', 'funnel', 'funnels', 'design', 'landing'], a: 'Yes. Brussd builds GoHighLevel websites and funnels, and custom responsive websites, such as a seven-page site for Integrated Benefit Systems.' },
+    { id: 'b2b', q: 'Do you work with B2B companies?', keys: ['b2b', 'business', 'company', 'companies', 'sales team', 'brokerage', 'brokerages', 'industry', 'who do you'], a: 'Yes. Brussd builds lead systems and websites for real estate agents, teams and brokerages, and for B2B sales teams.' },
     { id: 'projects', q: 'What projects can you show?', keys: ['project', 'projects', 'case study', 'portfolio', 'example', 'examples', 'work', 'client', 'clients'], a: 'Two projects come up most. One is a lead system for a real estate advisory firm, whose name is confidential, though the automation is real. The other is a seven-page website for Integrated Benefit Systems.', cta: { label: 'See the projects →', href: '#projects' } },
     { id: 'firm', q: 'Tell me about the lead system', keys: ['advisory', 'lead system', 'instant', 'tier', 'hot', 'warm', 'cold', 'scoring', 'speed'], a: 'It was built in GoHighLevel. Every inquiry gets an instant text and email (based on consent), a Hot, Warm or Cold tier and an agent alert, so no lead waits. The best leads show up first, and results differ for each business.' },
-    { id: 'ibs', q: 'Tell me about the Integrated Benefit Systems site', keys: ['integrated', 'benefit', 'benefits', 'ibs', 'seven-page', 'seven page'], a: 'It is a seven-page responsive website for a benefits advisory firm. It sends employers and data-licensing prospects down two separate paths. brussd built it with Claude AI artifacts and VS Code.' },
-    { id: 'results', q: 'Do you guarantee results?', keys: ['guarantee', 'guaranteed', 'results', 'promise', 'roi', 'sales', 'leads numbers'], a: 'No. brussd doesn’t promise results. He builds the system carefully and tests it, and results depend on your business.' },
-    { id: 'ai', q: 'Do you use AI?', keys: ['ai', 'chatgpt', 'openai', 'artificial', 'agent', 'agents'], a: 'AI is how brussd builds faster. He uses tools such as Claude and VS Code, so projects ship sooner. His graphic design is made without AI-generated images.' },
-    { id: 'avail', q: 'When are you available?', keys: ['available', 'availability', 'reply', 'respond', 'response', 'hours', 'timezone', 'online', 'open'], a: 'brussd works independently and replies to messages in under 24 hours. He is open for new clients. You can reach him at ' + MAIL + '.' },
-    { id: 'legal', q: 'Is it legal to text my leads?', keys: ['legal', 'law', 'laws', 'compliant', 'compliance', 'tcpa', 'a2p', 'sms', 'consent', 'texting', 'gdpr'], a: 'brussd can’t give legal advice. For messaging laws, each client should check with their own advisor.' },
-    { id: 'private', q: 'phone, school, CV', hidden: true, keys: ['phone', 'number', 'school', 'university', 'hobby', 'hobbies', 'cv', 'resume', 'age', 'address', 'married', 'family', 'salary'], a: 'brussd keeps personal details private. What he shares is that he is from Isabela, Philippines, with 3+ years as a real estate agent.' },
-    { id: 'contact', q: 'How do I contact brussd?', keys: ['contact', 'email', 'reach', 'message', 'talk', 'hire', 'hello', 'hi', 'hey'], a: 'Email ' + MAIL + '. brussd replies in under 24 hours.', mail: true }
+    { id: 'ibs', q: 'Tell me about the Integrated Benefit Systems site', keys: ['integrated', 'benefit', 'benefits', 'ibs', 'seven-page', 'seven page'], a: 'It is a seven-page responsive website for a benefits advisory firm. It sends employers and data-licensing prospects down two separate paths. Brussd built it with Claude AI artifacts and VS Code.' },
+    { id: 'results', q: 'Do you guarantee results?', keys: ['guarantee', 'guaranteed', 'results', 'promise', 'roi', 'sales', 'leads numbers'], a: 'No. Brussd doesn’t promise results. He builds the system carefully and tests it, and results depend on your business.' },
+    { id: 'ai', q: 'Do you use AI?', keys: ['ai', 'chatgpt', 'openai', 'artificial', 'agent', 'agents'], a: 'AI is how Brussd builds faster. He uses tools such as Claude and VS Code, so projects ship sooner. His graphic design is made without AI-generated images.' },
+    { id: 'avail', q: 'When are you available?', keys: ['available', 'availability', 'reply', 'respond', 'response', 'hours', 'timezone', 'online', 'open'], a: 'Brussd works independently and replies to messages in under 24 hours. He is open for new clients. You can reach him at ' + MAIL + '.' },
+    { id: 'legal', q: 'Is it legal to text my leads?', keys: ['legal', 'law', 'laws', 'compliant', 'compliance', 'tcpa', 'a2p', 'sms', 'consent', 'texting', 'gdpr'], a: 'Brussd can’t give legal advice. For messaging laws, each client should check with their own advisor.' },
+    { id: 'private', q: 'phone, school, CV', hidden: true, keys: ['phone', 'number', 'school', 'university', 'hobby', 'hobbies', 'cv', 'resume', 'age', 'address', 'married', 'family', 'salary'], a: 'Brussd keeps personal details private. What he shares is that he is from Isabela, Philippines, with 3+ years as a real estate agent.' },
+    { id: 'contact', q: 'How do I contact Brussd?', keys: ['contact', 'email', 'reach', 'message', 'talk', 'hire', 'hello', 'hi', 'hey'], a: 'Email ' + MAIL + '. Brussd replies in under 24 hours.', mail: true }
   ];
   var CHIPS = ['about', 'build', 'process', 'cost', 'audit', 'projects', 'web', 'ghl', 'results', 'b2b', 'avail', 'tools'];
-  var FALLBACK = { a: 'That isn’t in my notes. Email ' + MAIL + ' and brussd will reply in under 24 hours.', mail: true };
+  var FALLBACK = { a: 'That isn’t in my notes. Email ' + MAIL + ' and Brussd will reply in under 24 hours.', mail: true };
   var STOP = /^(a|an|the|do|does|is|are|you|your|i|me|my|to|of|for|and|or|in|on|with|it|be|this|that|can|will|brussd|please|tell|about)$/;
 
   var findAnswer = function (text) {
@@ -212,7 +212,7 @@
 
     var botMessage = function (entry) {
       var box = el('div', 'msg msg-bot');
-      box.append(el('span', 'who mono', 'brussd'));
+      box.append(el('span', 'who mono', 'Brussd'));
       entry.a.split('\n\n').forEach(function (part) { box.append(el('p', '', part)); });
       var set = entry.photos && PHOTOS[entry.photos];
       if (set) {
@@ -264,7 +264,7 @@
     var reply = function (entry) {
       var typing = el('div', 'msg msg-bot typing');
       typing.setAttribute('role', 'status');
-      typing.append(el('span', 'sr-only', 'brussd is typing'), el('span'), el('span'), el('span'));
+      typing.append(el('span', 'sr-only', 'Brussd is typing'), el('span'), el('span'), el('span'));
       var wait = reduce.matches ? 0 : 550;
       if (wait) { log.append(typing); scrollDown(); }
       setTimeout(function () {
@@ -286,13 +286,13 @@
 
     var buildChat = function () {
       chat = el('section', 'chat');
-      chat.setAttribute('aria-label', 'Ask brussd');
+      chat.setAttribute('aria-label', 'Ask Brussd');
       var head = el('div', 'panel-head');
       var back = el('button', 'panel-close mono', '← back');
       back.type = 'button';
       back.setAttribute('aria-label', 'Back to popular searches');
       back.addEventListener('click', function () { endChat(true); });
-      var title = el('p', 'mono', '/ Ask brussd');
+      var title = el('p', 'mono', '/ Ask Brussd');
       var esc = el('button', 'panel-close mono', 'esc');
       esc.type = 'button';
       esc.setAttribute('aria-label', 'Close (esc)');
@@ -317,13 +317,13 @@
       asked = { about: true };
       log.textContent = '';
       panel.classList.add('is-chat');
-      panel.setAttribute('aria-label', 'Ask brussd');
+      panel.setAttribute('aria-label', 'Ask Brussd');
       chat.hidden = false;
       input.value = '';
       syncCue();
-      input.setAttribute('aria-label', 'Ask a question about brussd');
-      input.setAttribute('placeholder', 'Ask a question about brussd…');
-      addUser('Learn more about brussd');
+      input.setAttribute('aria-label', 'Ask a question about Brussd');
+      input.setAttribute('placeholder', 'Ask a question about Brussd…');
+      addUser('Learn more about Brussd');
       reply({ a: INTRO });
       drawChips();
       skipOpen = true;
@@ -394,11 +394,11 @@
     /* Rotating suggestions: the text sits in a layer over the field, so it can wipe in and out. */
     var LINES = [
       ['Search automations, projects or services\u2026', 'Search projects or services\u2026'],
-      'Search projects built by brussd\u2026',
-      'Learn more about brussd\u2026',
+      'Search projects built by Brussd\u2026',
+      'Learn more about Brussd\u2026',
       'Ask how a lead system works\u2026',
       'Search lead automations\u2026',
-      ['See the websites brussd designed\u2026', 'See brussd\u2019s websites\u2026'],
+      ['See the websites Brussd designed\u2026', 'See Brussd\u2019s websites\u2026'],
       'Ask about the free lead audit\u2026'
     ];
     var field = el('span', 'search-field');
