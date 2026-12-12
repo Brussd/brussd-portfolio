@@ -59,7 +59,16 @@
     {"title":"Client projects","tag":"Project","href":"#projects","blurb":"Two client builds, with the problem, the build and the result.","words":"projects case study client result overview slides real estate b2b"},
     {"title":"Pricing","tag":"Info","href":"#book","blurb":"Shared on the free audit call.","words":"pricing price cost package packages fee"},
     {"title":"Free lead-process audit","tag":"Service","href":"#book","blurb":"A free 30-minute call to find where your leads slip.","words":"audit book call contact free"},
-    {"title":"Frequently asked questions","tag":"Info","href":"#book","blurb":"Tools, getting started and what makes brussd different.","words":"faq questions tools gohighlevel start"}
+    {"title":"Frequently asked questions","tag":"Info","href":"#book","blurb":"Tools, getting started and what makes brussd different.","words":"faq questions tools gohighlevel start"},
+    {"title":"Pipeline restoration","tag":"service","href":"#about","blurb":"Rebuild your stages so every lead is tracked from first contact to booked call.","words":"pipeline stages tracking lead first contact booked call rebuild restore","group":"what"},
+    {"title":"CRM organization","tag":"service","href":"#about","blurb":"Tidy fields, tags and ownership so your team knows who to contact and why.","words":"crm organize organise fields tags ownership owner tidy","group":"what"},
+    {"title":"Data clean-up","tag":"service","href":"#about","blurb":"Remove duplicates, fill gaps and fix messy records.","words":"data cleanup clean duplicates duplicate records messy gaps","group":"what"},
+    {"title":"Task automation","tag":"service","href":"#about","blurb":"Replies, follow-ups and alerts that run on their own, so nothing sits untouched.","words":"task automation automate replies follow-up alerts hands-off","group":"what"},
+    {"title":"CRM migration","tag":"service","href":"#about","blurb":"Move from spreadsheets or another CRM into GoHighLevel, with clean data from day one.","words":"crm migration migrate move import spreadsheet gohighlevel switch","group":"what"},
+    {"title":"Business dashboards","tag":"service","href":"#about","blurb":"See leads, replies and bookings in one place.","words":"dashboard dashboards reporting report leads replies bookings metrics","group":"what"},
+    {"title":"Database reactivation","tag":"service","href":"#about","blurb":"Re-engage old leads with a short follow-up sequence.","words":"database reactivation reengage re-engage old leads dormant sequence","group":"what"},
+    {"title":"Websites","tag":"service","href":"#about","blurb":"Simple sites and forms that send leads straight into your CRM.","words":"website websites site sites form forms web design crm","group":"what"},
+    {"title":"And more","tag":"ask","href":"#book","blurb":"Something else slipping? Tell me on a free audit.","words":"more other something else slipping free audit book call","group":"what"}
   ];
 
   /* Pre-written answers, taken only from knowledge base.md. No server, no API. */
@@ -147,6 +156,8 @@
     var skipOpen = false;
     var chat = null;
     var chatOn = false;
+    var servicesMode = false;
+    var returnTo = null;
     var asked = {};
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
     var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
@@ -169,14 +180,18 @@
     var render = function () {
       var query = input.value.trim().toLowerCase();
       var terms = query ? query.split(/\s+/) : [];
-      var matches = terms.length
+      var showServices = servicesMode && !terms.length;
+      var matches = showServices
+        ? SEARCH_INDEX.filter(function (item) { return item.group === 'what'; })
+        : terms.length
         ? SEARCH_INDEX.filter(function (item) {
             var hay = (item.title + ' ' + item.tag + ' ' + item.blurb + ' ' + item.words).toLowerCase();
             return terms.every(function (term) { return hay.indexOf(term) !== -1; });
           }).slice(0, 6)
         : SEARCH_INDEX.slice(0, 3);
 
-      label.textContent = '/ ' + (terms.length ? 'Results' : 'Popular searches');
+      panel.classList.toggle('is-services', showServices);
+      label.textContent = '/ ' + (showServices ? 'What I do' : terms.length ? 'Results' : 'Popular searches');
       list.textContent = '';
       matches.forEach(function (item) {
         var link = el(item.action ? 'button' : 'a', 'result');
@@ -307,6 +322,8 @@
 
     var startChat = function () {
       if (!chat) buildChat();
+      servicesMode = false;
+      panel.classList.remove('is-services');
       chatOn = true;
       asked = { about: true };
       log.textContent = '';
@@ -350,14 +367,40 @@
     };
     var close = function (refocus) {
       if (chatOn) endChat(false);
+      servicesMode = false;
+      panel.classList.remove('is-services');
       panel.hidden = true;
       form.classList.add('calm');
-      if (refocus && document.activeElement !== input) {
+      if (refocus && returnTo) {
+        returnTo.focus();
+      } else if (refocus && document.activeElement !== input) {
         skipOpen = true;
         input.focus();
         skipOpen = false;
       }
+      returnTo = null;
     };
+
+    /* "Learn more" in the About section opens the panel with the service list. */
+    var learn = document.querySelector('[data-open-services]');
+    if (learn) {
+      learn.addEventListener('click', function () {
+        if (chatOn) endChat(false);
+        servicesMode = true;
+        returnTo = learn;
+        input.value = '';
+        syncCue();
+        open();
+        render();
+        if (finePointer.matches) {
+          skipOpen = true;
+          input.focus({ preventScroll: true });
+          skipOpen = false;
+        } else {
+          panel.querySelector('.panel-close').focus({ preventScroll: true });
+        }
+      });
+    }
 
     /* Rotating suggestions: the text sits in a layer over the field, so it can wipe in and out. */
     var LINES = [
@@ -418,7 +461,7 @@
 
     input.addEventListener('focus', function () { if (!skipOpen) open(); });
     input.addEventListener('click', open);
-    input.addEventListener('input', function () { syncCue(); if (!chatOn) open(); });
+    input.addEventListener('input', function () { if (input.value) servicesMode = false; syncCue(); if (!chatOn) open(); });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!chatOn) { open(); return; }

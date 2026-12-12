@@ -444,3 +444,8 @@ button.result{width:100%;border:0;background:transparent;font:inherit;text-align
   .search:focus-within::after{transition:clip-path .25s cubic-bezier(.2,.7,.3,1),visibility 0s}
   .search.calm::after,.search.calm:focus-within::after{visibility:hidden;transition:clip-path .25s cubic-bezier(.2,.7,.3,1),visibility 0s linear .25s}
 }
+
+/* About: Learn more button and the What I do panel */
+.about-more{align-self:flex-start;min-height:48px;padding:0 22px;background:transparent;font-family:inherit;cursor:pointer}
+.panel.is-services{max-height:60vh;box-sizing:border-box}
+@supports (height:1dvh){.panel.is-services{max-height:60dvh}}
