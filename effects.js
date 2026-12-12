@@ -51,6 +51,27 @@
     if (lenis && lenis.isScrolling === 'smooth' && SCROLL_KEYS.indexOf(e.key) !== -1) lenis.reset();
   }, true);
 
+  /* Links to the top of the page scroll up without leaving #top in the address bar. */
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    var link = e.target.closest('a[href="#top"]');
+    var top = link && document.getElementById('top');
+    if (!top) return;
+    e.preventDefault();
+    if (window.location.hash) window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    if (!top.hasAttribute('tabindex')) {
+      top.setAttribute('tabindex', '-1');
+      top.setAttribute('data-jumped', '');
+      top.addEventListener('blur', function () {
+        top.removeAttribute('tabindex');
+        top.removeAttribute('data-jumped');
+      }, { once: true });
+    }
+    top.focus({ preventScroll: true });
+    if (lenis) lenis.scrollTo(0);
+    else window.scrollTo({ top: 0, behavior: reduced.matches ? 'auto' : 'smooth' });
+  });
+
   /* Same-page links glide to their target and move keyboard focus there. */
   document.addEventListener('click', function (e) {
     if (!lenis || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;

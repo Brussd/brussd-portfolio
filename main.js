@@ -2,6 +2,11 @@
 (function () {
   'use strict';
 
+  /* Clean address bar: drop .html from old or autocompleted links (live site only). */
+  if (/\.html$/.test(location.pathname) && !/^(localhost|127\.|\[::1\])/.test(location.hostname) && window.history.replaceState) {
+    window.history.replaceState(null, '', location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '') + location.search + location.hash);
+  }
+
   /* ---------- Home: Hot / Warm / Cold ---------- */
   var tiers = document.querySelectorAll('.tier-btn');
   tiers.forEach(function (btn) {
