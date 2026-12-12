@@ -74,7 +74,7 @@
   /* Pre-written answers, taken only from knowledge base.md. No server, no API. */
   var MAIL = 'contact.brussd@gmail.com';
   var AUDIT = { label: 'Book a free audit →', href: 'https://calendly.com/contact-brussd/free-lead-audit', external: true };
-  var INTRO = 'brussd has 3+ years of experience in real estate, handling leads from first inquiry to closing. He is an automation and web designer from Isabela, Philippines (full name Ebberussd Bansuan), and builds lead systems and websites for real estate and B2B teams. He works independently, with direct communication, and is open for new clients.';
+  var INTRO = 'brussd is Ebberussd Bansuan, an automation and web designer from Isabela, Philippines.\n\nHe has 3+ years of experience in real estate, handling leads from first inquiry to closing. Today he builds lead systems and websites for real estate and B2B teams.\n\nHe works independently, with direct communication, and is open for new clients.';
   var PHOTOS = {
     designs: {
       dir: 'designs',
@@ -212,7 +212,8 @@
 
     var botMessage = function (entry) {
       var box = el('div', 'msg msg-bot');
-      box.append(el('span', 'who mono', 'brussd'), el('p', '', entry.a));
+      box.append(el('span', 'who mono', 'brussd'));
+      entry.a.split('\n\n').forEach(function (part) { box.append(el('p', '', part)); });
       var set = entry.photos && PHOTOS[entry.photos];
       if (set) {
         var shots = el('ul', 'shots');
