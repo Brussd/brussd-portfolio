@@ -43,7 +43,7 @@
 
   /* ---------- Home: ask:// search ---------- */
   var SEARCH_INDEX = [
-    {"title":"Learn more about Brussd","tag":"About","action":"chat","blurb":"Ask a question and get the short answer.","words":"about brussd who background experience real estate isabela bio ask question"},
+    {"title":"Learn more about Brussd","tag":"About","action":"chat","blurb":"Ask a question and get the short answer.","words":"about brussd ebberussd bansuan who background experience real estate isabela bio ask question"},
     {"title":"Form Lead Scoring","tag":"Automation","href":"#projects","blurb":"Tags and scores every form lead Hot, Warm or Cold, then confirms by SMS and email.","words":"speed-to-lead qualification form sms email alert tier case study real estate"},
     {"title":"Email Outreach Sequence","tag":"Automation","href":"#work","blurb":"Sends a five-email sequence and stops when a lead replies or books.","words":"email outreach campaign cold sequence follow-up reply unsubscribe pipeline b2b"},
     {"title":"Buyer & Seller Lead Capture","tag":"Automation","href":"#work","blurb":"Routes buyers and sellers into the right follow-up.","words":"buyer seller routing lead capture real estate"},
@@ -68,7 +68,8 @@
     {"title":"Business dashboards","tag":"service","href":"#about","blurb":"See leads, replies and bookings in one place.","words":"dashboard dashboards reporting report leads replies bookings metrics","group":"what"},
     {"title":"Database reactivation","tag":"service","href":"#about","blurb":"Re-engage old leads with a short follow-up sequence.","words":"database reactivation reengage re-engage old leads dormant sequence","group":"what"},
     {"title":"Websites and landing pages","tag":"service","href":"#about","blurb":"Simple websites, landing pages and forms that send leads straight into your CRM.","words":"website websites landing page pages site sites form forms web design crm","group":"what"},
-    {"title":"And more","tag":"ask","href":"#book","blurb":"Something else slipping? Tell me on a free audit.","words":"more other something else slipping free audit book call","group":"what"}
+    {"title":"And more","tag":"ask","href":"#book","blurb":"Something else slipping? Tell me on a free audit.","words":"more other something else slipping free audit book call","group":"what"},
+    {"title":"Ebberussd Bansuan","tag":"About","href":"#about","blurb":"I'm Ebberussd Bansuan, known online as Brussd. I fix the parts of your CRM where leads get lost: messy data, broken pipelines and manual follow-up. I use AI to build faster.","words":"brussd ebberussd bansuan brussd bansuan ebberussd bansuan name who founder about"}
   ];
 
   /* Pre-written answers, taken only from knowledge base.md. No server, no API. */
@@ -91,7 +92,7 @@
   };
 
   var ANSWERS = [
-    { id: 'about', q: 'Who is Brussd?', keys: ['who', 'about', 'background', 'experience', 'isabela', 'based', 'from', 'bio', 'agent', 'nickname', 'name'], a: INTRO },
+    { id: 'about', q: 'Who is Brussd?', keys: ['who', 'about', 'background', 'experience', 'isabela', 'based', 'from', 'bio', 'agent', 'nickname', 'name', 'ebberussd', 'bansuan'], a: INTRO },
     { id: 'build', q: 'What do you build?', keys: ['build', 'services', 'service', 'offer', 'automation', 'automations', 'workflow', 'workflows', 'lead system', 'do you do', 'what do you'], a: 'I fix the parts of your CRM where leads get lost: messy data, broken pipelines and manual follow-up.\n\nThat means rebuilding your pipeline stages, organising fields, tags and ownership, cleaning up your data, and migrating you into GoHighLevel or the CRM you prefer, from spreadsheets or your current system. On top of that, I automate replies, follow-ups and alerts, build dashboards for leads, replies and bookings, re-engage old leads, and build the websites and landing pages that feed your CRM.\n\nI also do graphic design, not AI-generated. Some of it is below.', photos: 'designs', links: [{ label: 'See workflows \u2192', href: 'workflows' }, { label: 'See websites \u2192', href: 'websites' }] },
     { id: 'process', q: 'How does it work?', keys: ['process', 'how does it work', 'how it works', 'working together', 'start', 'steps', 'begin', 'invoice', 'contract'], a: 'Every project starts with a conversation, by call, SMS or email, about the problem, the current process and the tools to use. Then Brussd sends an invoice that lists everything included, and a contract sets the terms before work starts.' },
     { id: 'cost', q: 'How much does it cost?', keys: ['cost', 'price', 'pricing', 'how much', 'charge', 'fee', 'quote', 'rate', 'budget', 'expensive', 'cheap'], a: 'It depends on what is discussed. Every project is custom, so pricing is shared after your needs are clear. A free lead audit is a good first step.', cta: AUDIT },
