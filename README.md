@@ -13,7 +13,6 @@ Personal portfolio of Ebberussd Bansuan. Plain HTML, CSS and JavaScript, with no
 | `main.js` | Lead tier buttons, `ask://` search, full-size viewer |
 | `effects.js` | Optional effects: smooth scroll, section markers, scroll reveals, dot spotlight. Remove its script tag to turn them all off |
 | `assets/` | Images and favicon |
-| `assets/land/` | Six optimised photos shown in the "Learn more about brussd" chat (originals stay in `land acquisition images/`, which is git-ignored) |
 | `assets/vendor/` | Lenis 1.3.30 (MIT licence), used for smooth scroll |
 
 ## Run it locally

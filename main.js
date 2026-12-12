@@ -43,7 +43,7 @@
 
   /* ---------- Home: ask:// search ---------- */
   var SEARCH_INDEX = [
-    {"title":"Learn more about brussd","tag":"About","action":"chat","blurb":"Ask a question and get the short answer, with photos from the field.","words":"about brussd who background experience real estate agent isabela bio ask question land acquisition"},
+    {"title":"Learn more about brussd","tag":"About","action":"chat","blurb":"Ask a question and get the short answer.","words":"about brussd who background experience real estate isabela bio ask question"},
     {"title":"Form Lead Scoring","tag":"Automation","href":"#projects","blurb":"Tags and scores every form lead Hot, Warm or Cold, then confirms by SMS and email.","words":"speed-to-lead qualification form sms email alert tier case study real estate"},
     {"title":"Email Outreach Sequence","tag":"Automation","href":"#work","blurb":"Sends a five-email sequence and stops when a lead replies or books.","words":"email outreach campaign cold sequence follow-up reply unsubscribe pipeline b2b"},
     {"title":"Buyer & Seller Lead Capture","tag":"Automation","href":"#work","blurb":"Routes buyers and sellers into the right follow-up.","words":"buyer seller routing lead capture real estate"},
@@ -74,20 +74,8 @@
   /* Pre-written answers, taken only from knowledge base.md. No server, no API. */
   var MAIL = 'contact.brussd@gmail.com';
   var AUDIT = { label: 'Book a free audit →', href: 'https://calendly.com/contact-brussd/free-lead-audit', external: true };
-  var INTRO = 'brussd has 3+ years of experience as a real estate agent, handling leads from first inquiry to closing. He is an automation and web designer from Isabela, Philippines (full name Ebberussd Bansuan), and builds lead systems and websites for real estate and B2B teams. He works independently, with direct communication, and is open for new clients.';
+  var INTRO = 'brussd has 3+ years of experience in real estate, handling leads from first inquiry to closing. He is an automation and web designer from Isabela, Philippines (full name Ebberussd Bansuan), and builds lead systems and websites for real estate and B2B teams. He works independently, with direct communication, and is open for new clients.';
   var PHOTOS = {
-    land: {
-      dir: 'land',
-      note: 'Land acquisition site visits and meetings. Faces are blurred for privacy.',
-      items: [
-        ['site-visit-group', 'A group photo at a land site with a house behind, faces blurred'],
-        ['signing-table', 'A group around a table holding signed papers, faces blurred'],
-        ['field-walk', 'A group on a dirt path through a green field, faces blurred'],
-        ['drone-survey-site', 'A group on open land with vehicles and a drone controller, faces blurred'],
-        ['surveyor-office-plan', 'Holding a survey plan in a surveyor\u2019s office, faces blurred'],
-        ['client-meeting-plan', 'A table meeting with a land plan spread out, faces blurred']
-      ]
-    },
     designs: {
       dir: 'designs',
       note: 'A few of the graphic designs brussd has made.',
@@ -335,7 +323,7 @@
       input.setAttribute('aria-label', 'Ask a question about brussd');
       input.setAttribute('placeholder', 'Ask a question about brussd…');
       addUser('Learn more about brussd');
-      reply({ a: INTRO, photos: 'land' });
+      reply({ a: INTRO });
       drawChips();
       skipOpen = true;
       (finePointer.matches ? input : chat.back).focus({ preventScroll: true, focusVisible: false });
