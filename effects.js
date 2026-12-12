@@ -55,8 +55,8 @@
      keyboard focus there. The address bar stays clean: no #hash is added. */
   document.addEventListener('click', function (e) {
     if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-    var link = e.target.closest('a[href^="#"]');
-    var id = link && link.getAttribute('href').slice(1);
+    var link = e.target.closest('a[data-go], a[href^="#"]');
+    var id = link && (link.getAttribute('data-go') || link.getAttribute('href').slice(1));
     var target = id && document.getElementById(id);
     if (!target) return;
     e.preventDefault();

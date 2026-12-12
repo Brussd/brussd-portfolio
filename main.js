@@ -2,6 +2,21 @@
 (function () {
   'use strict';
 
+  /* Buttons that point at a home section (/ work, / about) link to the plain home page.
+     From another page, remember the section, then scroll to it once the home page has loaded. */
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[data-go]');
+    if (!link || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    if (document.getElementById(link.getAttribute('data-go'))) return;
+    try { sessionStorage.setItem('brussd-go', link.getAttribute('data-go')); } catch (err) {}
+  });
+  window.addEventListener('load', function () {
+    var id = null;
+    try { id = sessionStorage.getItem('brussd-go'); sessionStorage.removeItem('brussd-go'); } catch (err) {}
+    var target = id && id !== 'top' && document.getElementById(id);
+    if (target) target.scrollIntoView({ behavior: 'auto' });
+  });
+
   /* Arriving from another page on /#work or /#about: the browser has already jumped to the section,
      so drop the #hash from the address bar once the page has loaded. */
   window.addEventListener('load', function () {
