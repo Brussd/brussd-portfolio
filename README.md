@@ -34,9 +34,9 @@ Then open http://localhost:8000. Opening `index.html` directly also works.
 - **Section markers:** one per element with a `data-section="Name"` attribute.
 
 ## Before deploying
-1. Done: the canonical, Open Graph and JSON-LD URLs use `https://www.brussd.com`. Update them if the domain ever changes.
-1. Replace `https://YOUR-DOMAIN.example` in all three HTML files with the real address, with no trailing slash. It appears in the canonical tag, the Open Graph tags and the home page JSON-LD.
-2. Replace the `href="#"` walkthrough link in `index.html`: project 01 "Watch the walkthrough".
+
+1. The canonical, Open Graph and JSON-LD URLs use `https://www.brussd.com`. Update them in all three HTML files, `sitemap.xml` and `robots.txt` if the domain ever changes.
+2. The project 01 "Watch the walkthrough" button links to its Loom video. Replace the link in `index.html` if the video changes.
 
 ## Deploying
 
