@@ -66,7 +66,7 @@
 
   var ANSWERS = [
     { id: 'about', q: 'Who is brussd?', keys: ['who', 'about', 'background', 'experience', 'isabela', 'based', 'from', 'bio', 'agent', 'nickname', 'name'], a: INTRO },
-    { id: 'build', q: 'What do you build?', keys: ['build', 'services', 'service', 'offer', 'automation', 'automations', 'workflow', 'workflows', 'lead system', 'do you do', 'what do you'], a: 'brussd builds systems that save every lead to your CRM, reply fast, sort leads by fit and follow up until a call is booked. That covers instant lead intake, missed call text back, booking and reminders, and nurture sequences. He also builds the websites behind them, and does graphic design without AI-generated images.', photos: 'designs', links: [{ label: 'See workflows \u2192', href: 'workflows.html' }, { label: 'See websites \u2192', href: 'websites.html' }] },
+    { id: 'build', q: 'What do you build?', keys: ['build', 'services', 'service', 'offer', 'automation', 'automations', 'workflow', 'workflows', 'lead system', 'do you do', 'what do you'], a: 'brussd builds systems that save every lead to your CRM, reply fast, sort leads by fit and follow up until a call is booked. That covers instant lead intake, missed call text back, booking and reminders, and nurture sequences. He also builds the websites behind them, and does graphic design without AI-generated images.', photos: 'designs', links: [{ label: 'See workflows \u2192', href: 'workflows' }, { label: 'See websites \u2192', href: 'websites' }] },
     { id: 'process', q: 'How does it work?', keys: ['process', 'how does it work', 'how it works', 'working together', 'start', 'steps', 'begin', 'invoice', 'contract'], a: 'Every project starts with a conversation, by call, SMS or email, about the problem, the current process and the tools to use. Then brussd sends an invoice that lists everything included, and a contract sets the terms before work starts.' },
     { id: 'cost', q: 'How much does it cost?', keys: ['cost', 'price', 'pricing', 'how much', 'charge', 'fee', 'quote', 'rate', 'budget', 'expensive', 'cheap'], a: 'It depends on what is discussed. Every project is custom, so pricing is shared after your needs are clear. A free lead audit is a good first step.', cta: AUDIT },
     { id: 'time', q: 'How long does it take?', keys: ['long', 'timeline', 'time', 'weeks', 'days', 'deadline', 'turnaround', 'delivery', 'fast', 'quick'], a: 'It depends on the agreed project. A single automation usually takes less than a week, depending on how complex it is. For websites, the timeline depends on scope and is agreed on the call.' },
@@ -134,7 +134,7 @@
     /* Targets that live on the home page get a home page link when searched from another page. */
     var resolve = function (href) {
       var id = href.charAt(0) === '#' ? href.slice(1) : '';
-      return id && !document.getElementById(id) ? 'index.html' + href : href;
+      return id && !document.getElementById(id) ? './' + href : href;
     };
 
     var render = function () {
