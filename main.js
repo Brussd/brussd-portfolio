@@ -2,6 +2,15 @@
 (function () {
   'use strict';
 
+  /* Arriving from another page on /#work or /#about: the browser has already jumped to the section,
+     so drop the #hash from the address bar once the page has loaded. */
+  window.addEventListener('load', function () {
+    var id = location.hash.slice(1);
+    if (id && document.getElementById(id) && window.history.replaceState) {
+      window.history.replaceState(null, '', location.pathname + location.search);
+    }
+  });
+
   /* Clean address bar: drop .html from old or autocompleted links (live site only). */
   if (/\.html$/.test(location.pathname) && !/^(localhost|127\.|\[::1\])/.test(location.hostname) && window.history.replaceState) {
     window.history.replaceState(null, '', location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '') + location.search + location.hash);

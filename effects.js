@@ -51,36 +51,16 @@
     if (lenis && lenis.isScrolling === 'smooth' && SCROLL_KEYS.indexOf(e.key) !== -1) lenis.reset();
   }, true);
 
-  /* Links to the top of the page scroll up without leaving #top in the address bar. */
+  /* Same-page links (/ work, / about, the logo) glide to their section and move
+     keyboard focus there. The address bar stays clean: no #hash is added. */
   document.addEventListener('click', function (e) {
     if (e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-    var link = e.target.closest('a[href="#top"]');
-    var top = link && document.getElementById('top');
-    if (!top) return;
-    e.preventDefault();
-    if (window.location.hash) window.history.replaceState(null, '', window.location.pathname + window.location.search);
-    if (!top.hasAttribute('tabindex')) {
-      top.setAttribute('tabindex', '-1');
-      top.setAttribute('data-jumped', '');
-      top.addEventListener('blur', function () {
-        top.removeAttribute('tabindex');
-        top.removeAttribute('data-jumped');
-      }, { once: true });
-    }
-    top.focus({ preventScroll: true });
-    if (lenis) lenis.scrollTo(0);
-    else window.scrollTo({ top: 0, behavior: reduced.matches ? 'auto' : 'smooth' });
-  });
-
-  /* Same-page links glide to their target and move keyboard focus there. */
-  document.addEventListener('click', function (e) {
-    if (!lenis || e.defaultPrevented || e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     var link = e.target.closest('a[href^="#"]');
     var id = link && link.getAttribute('href').slice(1);
     var target = id && document.getElementById(id);
     if (!target) return;
     e.preventDefault();
-    if (window.location.hash !== '#' + id) window.history.pushState(null, '', '#' + id);
+    if (window.location.hash) window.history.replaceState(null, '', window.location.pathname + window.location.search);
     if (!target.hasAttribute('tabindex')) {
       target.setAttribute('tabindex', '-1');
       target.setAttribute('data-jumped', '');
@@ -90,7 +70,14 @@
       }, { once: true });
     }
     target.focus({ preventScroll: true });
-    lenis.scrollTo(target);
+    if (id === 'top') {
+      if (lenis) lenis.scrollTo(0);
+      else window.scrollTo({ top: 0, behavior: reduced.matches ? 'auto' : 'smooth' });
+    } else if (lenis) {
+      lenis.scrollTo(target);
+    } else {
+      target.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth' });
+    }
   });
 
   /* ---------- 2. Section markers on the right edge ---------- */
