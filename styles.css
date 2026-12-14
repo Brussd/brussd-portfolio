@@ -90,7 +90,7 @@ main{flex:1;display:flex;flex-direction:column}
 .project-shot{position:relative;aspect-ratio:1600/1100;overflow:hidden;min-width:0}
 .project-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 
-.flow{position:relative;min-height:260px;border:1px solid #FAFAF8;overflow:hidden;display:flex;flex-direction:column;gap:20px;padding:24px}
+.flow{position:relative;min-height:260px;background:#141413;border:1px solid #FAFAF8;overflow:hidden;display:flex;flex-direction:column;gap:20px;padding:24px}
 .flow>.dots-light{opacity:0.4;-webkit-mask-image:linear-gradient(200deg,#000 0%,transparent 65%);mask-image:linear-gradient(200deg,#000 0%,transparent 65%)}
 .flow>.tag{position:relative;align-self:flex-start}
 .flow-steps{position:relative;display:flex;flex-direction:column;align-items:stretch}
@@ -101,6 +101,7 @@ main{flex:1;display:flex;flex-direction:column}
 .tiers{display:flex;gap:8px}
 .tier-btn{flex:1;min-height:44px;padding:0;border-radius:0;border:1px solid #FAFAF8;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;cursor:pointer;background:transparent;color:#FAFAF8;font-weight:400}
 .tier-btn[aria-pressed="true"]{background:#FAFAF8;color:#141413;font-weight:500}
+@media (hover:hover){.tier-btn:hover{background:#3A3A37}.tier-btn[aria-pressed="true"]:hover{background:#C9C9C3}}
 .tier-btn:focus-visible{outline-offset:2px}
 .flow-stat{position:relative;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;border-top:1px solid rgba(250,250,248,0.35);padding-top:14px}
 .flow-stat strong{font-size:28px;font-weight:700;line-height:1}
